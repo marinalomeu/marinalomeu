@@ -1,14 +1,14 @@
 
 # Hello, Devs! Eu sou a Nina :)
-Estudo Engenharia de Produção e sou apaixonada por Design.<br>
-Tenho conhecimento e experiência em algumas ferramentas de design e, em 2022, <br>
+Estudo Engenharia de Produção e sou apaixonada por Tecnologia, Projetos e Processos.<br>
+Tenho conhecimento e experiência em algumas ferramentas de design e, em 2023, <br>
 me apaixonei pelo universo Dev, iniciando minha jornada no mundinho dos códigos!  
 > “Do, or do not. There is no “try” — Yoda
 
 
 ## 🚀 Crescimento
 Fiz um breve estágio como dev em tecnologias como JavaScript, AngularJS e PHP. <br>
-Hoje mantenho as atividades apenas como hobby e desafios pessoais :)
+Hoje mantenho as atividades como hobby, desafios pessoais e Serviços :)
     
 ## 💻 Techs
 <div style="display: inline_block">
