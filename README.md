@@ -1,75 +1,175 @@
+<!-- Creative Developer profile README for @marinalomeu -->
 
-# Hello, Devs! Eu sou a Nina :)
-Estudo Engenharia de Produção e sou apaixonada por Tecnologia, Projetos e Processos.<br>
-Tenho conhecimento e experiência em algumas ferramentas de design e, em 2023, <br>
-me apaixonei pelo universo Dev, iniciando minha jornada no mundinho dos códigos!  
-> “Do, or do not. There is no “try” — Yoda
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:22D3EE&height=210&section=header&text=Marina%20Lomeu&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Creative%20Developer%20%7C%20Digital%20Products%20%7C%20Automation&descAlignY=58&descSize=16" />
 
-## 🚀 Crescimento
-Fiz um breve estágio como dev em tecnologias como JavaScript, AngularJS e PHP. <br>
-Hoje mantenho as atividades como hobby, desafios pessoais e Serviços :)
-    
-## 💻 Techs
-<div style="display: inline_block">
-  <img align="center" alt="Nina-HTML" height="25" src="https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=HTML5&logoColor=white">
-  <img align="center" alt="Nina-CSS" height="25" src="https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge&logo=CSS3&logoColor=white">
-  <img align="center" alt="Nina-Js" height="25" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black">	 
-  <img align="center" alt="Nina-AngularJS" height="25" src="https://img.shields.io/badge/Angular-0F0F11.svg?style=for-the-badge&logo=Angular&logoColor=white">  
-  <img align="center" alt="Nina-PHP" height="25" src="https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=PHP&logoColor=white">
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=E879F9&center=true&vCenter=true&width=720&lines=Turning+ideas+into+digital+experiences;Building+products+with+purpose;Connecting+technology%2C+people+and+processes;Always+learning.+Always+creating." alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/marinalomeu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:marinablomeu@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-DB2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/marinalomeu"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
 </div>
 
-## 🎲 Contribuições    
-  <div>
-    <a href="https://github.com/marinalomeu">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marinalomeu&layout=compact&langs_count=7&theme=tokyonight"/>
-    <picture>
-      <source
-        srcset="https://github-readme-stats.vercel.app/api?username=marinalomeu&show_icons=true&theme=tokyonight"
-        media="(prefers-color-scheme: dark)"
-      />
-      <img height="165em" src="https://github-readme-stats.vercel.app/api?username=marinalomeu&show_icons=true&theme=tokyonight" />
-    </picture>
-</div>   
+---
 
-<div align="left" >
-    <img width="700em" src="https://github-readme-activity-graph.vercel.app/graph?username=marinalomeu&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=false" radius="40">
+## ✦ A little about me
+
+I'm a Production Engineering student with a strong interest in technology, product development and creative problem-solving.
+
+I enjoy connecting **ideas, people and processes** to build digital solutions that are useful, thoughtful and easy to use. My interests live at the intersection of software development, automation, product thinking and design.
+
+- ✨ Exploring the space between **technology and product**
+- 🧩 Interested in **process improvement, automation and AI**
+- 💻 Building personal projects and digital experiences
+- 🌱 Always learning, experimenting and turning ideas into reality
+
+---
+
+## ⌘ The developer console
+
+```bash
+┌──(marina㉿github)-[~/creative-lab]
+└─$ whoami
+
+  Marina Lomeu
+  Product-minded builder | Creative Developer
+
+┌──(marina㉿github)-[~/creative-lab]
+└─$ focus --list
+
+  [01] Digital products
+  [02] Frontend development
+  [03] Process automation
+  [04] Artificial intelligence
+  [05] Creative problem-solving
+
+┌──(marina㉿github)-[~/creative-lab]
+└─$ current-status
+
+  Building, learning & creating something meaningful... ✨
+```
+
+---
+
+## ⚡ Tech & tools
+
+<div align="center">
+
+**Currently building with**
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,postgres,git,github,vercel&theme=dark&perline=10" alt="Current technology stack" />
+
+**Exploring & working across**
+
+<img src="https://skillicons.dev/icons?i=figma,php,angular,vscode&theme=dark&perline=8" alt="Additional tools and technologies" />
+
 </div>
 
-<details><summary><h2>Principais projetos</h2></summary>
-    <div width="">
-        <p align="left">
-            <a href="https://github.com/marinalomeu/HeroesGallery">
-                <img width="348em" src="https://github-readme-stats.vercel.app/api/pin/?username=marinalomeu&repo=HeroesGallery&theme=tokyonight" alt="GitHub Stats" />
-            </a>
-            <a href="https://github.com/marinalomeu/portfolio">
-                <img width="348em" src="https://github-readme-stats.vercel.app/api/pin/?username=marinalomeu&repo=portfolio&theme=tokyonight" alt="GitHub Stats" />
-            </a>
-             <a href="https://github.com/marinalomeu/starWarsProject">
-                <img width="348em" src="https://github-readme-stats.vercel.app/api/pin/?username=marinalomeu&repo=starWarsProject&theme=tokyonight" alt="GitHub Stats" />
-            </a>
-            <a href="https://github.com/marinalomeu/nasaProject">
-                <img width="348em" src="https://github-readme-stats.vercel.app/api/pin/?username=marinalomeu&repo=nasaProject&theme=tokyonight" alt="GitHub Stats" />
-            </a>
-        </p>
-    </div>
-</details>
+---
 
+## 🚀 Selected projects
 
-## 📚 Próximos passos
-<div>
-<!--     <img align="center" alt="Nina-MUI" height="25" src="https://img.shields.io/badge/MUI-007FFF.svg?style=for-the-badge&logo=MUI&logoColor=white"> -->
-    <img align="center" alt="Nina-Bootstrap" height="25" src="https://img.shields.io/badge/Bootstrap-7952B3.svg?style=for-the-badge&logo=Bootstrap&logoColor=white">
-    <img align="center" alt="Nina-React" height="25" src="https://img.shields.io/badge/React-61DAFB.svg?style=for-the-badge&logo=React&logoColor=black">
-<!--     <img align="center" alt="Nina-Vue.js" height="25" src="https://img.shields.io/badge/Vue.js-4FC08D.svg?style=for-the-badge&logo=vuedotjs&logoColor=white"> -->
-    <img align="center" alt="Nina-TS" height="25" src="https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=TypeScript&logoColor=white">
+A few experiments and products from my digital lab.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💜 ritmo.</h3>
+      <p>A personal workout journal to organize training sessions, track sets and follow load progression.</p>
+      <p><sub>Next.js · React · TypeScript · Neon · Vercel</sub></p>
+      <a href="https://github.com/marinalomeu/ritmo-treinos">Explore repository →</a>
+      &nbsp;·&nbsp;
+      <a href="https://ritmo-treinos-coral.vercel.app">Live app</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 VOYA</h3>
+      <p>A travel, language and culture coach concept designed to connect learning with real-world experiences.</p>
+      <p><sub>Digital product · Languages · Culture</sub></p>
+      <a href="https://github.com/marinalomeu/voya">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛰️ NASA Project</h3>
+      <p>A hands-on project created to explore APIs and strengthen frontend development skills.</p>
+      <p><sub>JavaScript · API · Frontend practice</sub></p>
+      <a href="https://github.com/marinalomeu/nasaProject">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 Star Wars Project</h3>
+      <p>A creative coding experiment built as part of my journey learning and practicing development.</p>
+      <p><sub>Frontend · JavaScript · Learning project</sub></p>
+      <a href="https://github.com/marinalomeu/starWarsProject">Explore repository →</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub analytics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=marinalomeu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E879F9&icon_color=22D3EE&text_color=E5E7EB&rank_icon=github" alt="Marina's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marinalomeu&layout=compact&hide_border=true&bg_color=0D1117&title_color=E879F9&text_color=E5E7EB&langs_count=8" alt="Most used languages" />
 </div>
 
-      
-## 🌎 Socials	  
- <div>
-    <a href = "mailto:marinablomeu@gmail.com"><img height="30" src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-    <a href= "https://www.linkedin.com/in/marinalomeu/"><img height= "30"src= "https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=LinkedIn&logoColor=white"></a>
-    <a href= "https://discord.gg/marinalomeu" target="_blank"><img height="30" src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"></a>  
+<div align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=marinalomeu&hide_border=true&background=0D1117&ring=E879F9&fire=22D3EE&currStreakLabel=E879F9&sideLabels=E5E7EB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 </div>
 
+---
+
+## 🧊 Contribution universe
+
+<div align="center">
+
+<!-- Generated daily by .github/workflows/profile-3d.yml -->
+<img width="100%" src="https://raw.githubusercontent.com/marinalomeu/marinalomeu/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" />
+
+<!-- Generated daily by .github/workflows/snake.yml -->
+<img width="100%" src="https://raw.githubusercontent.com/marinalomeu/marinalomeu/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Contribution snake animation" />
+<img width="100%" src="https://raw.githubusercontent.com/marinalomeu/marinalomeu/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Contribution snake animation" />
+
+</div>
+
+---
+
+## 🎧 Currently listening
+
+<div align="center">
+
+Spotify Now Playing is part of this profile's setup. The live listening card will be enabled as soon as the Spotify profile is connected.
+
+<a href="https://open.spotify.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Find%20me%20on-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Let's connect
+
+I'm always happy to connect with people who enjoy building things, exchanging ideas and exploring what technology can make possible.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/marinalomeu/">LinkedIn</a>
+&nbsp; • &nbsp;
+<a href="mailto:marinablomeu@gmail.com">Email</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/marinalomeu">GitHub</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=marinalomeu&style=flat-square&color=E879F9&label=PROFILE+VIEWS" alt="Profile views" />
+
+<sub>Designed with curiosity, coffee and a little bit of ✨</sub>
+
+</div>
