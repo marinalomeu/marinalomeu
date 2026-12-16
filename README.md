@@ -144,13 +144,11 @@ A few experiments and products from my digital lab.
 
 <div align="center">
 
-Connect your Spotify account to generate a live card with your currently playing track and recent listening history.
-
-<a href="https://spotify-recently-played.jeffreyca.workers.dev/" target="_blank">
-  <img src="https://img.shields.io/badge/Connect%20Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Connect Spotify" />
+<a href="https://open.spotify.com/user/wi5lntndt5f8k6c0wxxndr1kt">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=wi5lntndt5f8k6c0wxxndr1kt&now_playing=1&progress=1&bg_color=0D1117&text_color=E5E7EB&accent_color=E879F9" alt="Marina's Spotify listening activity" />
 </a>
 
-After authorizing, copy the image snippet provided by the service into this section. The card supports a dark / Radical-style theme to match this profile.
+**One-time setup:** authorize your Spotify account in the [widget configurator](https://spotify-recently-played.jeffreyca.workers.dev/). The service only displays listening activity after the account has connected there. You can disconnect the integration from its configurator and revoke its access from [Spotify account apps](https://www.spotify.com/account/apps/).
 
 </div>
 
