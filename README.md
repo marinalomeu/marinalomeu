@@ -144,11 +144,13 @@ A few experiments and products from my digital lab.
 
 <div align="center">
 
-Spotify Now Playing is part of this profile's setup. The live listening card will be enabled as soon as the Spotify profile is connected.
+Connect your Spotify account to generate a live card with your currently playing track and recent listening history.
 
-<a href="https://open.spotify.com/" target="_blank">
-  <img src="https://img.shields.io/badge/Find%20me%20on-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
+<a href="https://spotify-recently-played.jeffreyca.workers.dev/" target="_blank">
+  <img src="https://img.shields.io/badge/Connect%20Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Connect Spotify" />
 </a>
+
+After authorizing, copy the image snippet provided by the service into this section. The card supports a dark / Radical-style theme to match this profile.
 
 </div>
 
