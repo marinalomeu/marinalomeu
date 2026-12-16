@@ -145,10 +145,10 @@ A few experiments and products from my digital lab.
 <div align="center">
 
 <a href="https://open.spotify.com/user/wi5lntndt5f8k6c0wxxndr1kt">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=wi5lntndt5f8k6c0wxxndr1kt&now_playing=1&progress=1&bg_color=0D1117&text_color=E5E7EB&accent_color=E879F9" alt="Marina's Spotify listening activity" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=wi5lntndt5f8k6c0wxxndr1kt&count=1&now_playing=1&progress=1&bg_color=0D1117&text_color=E5E7EB&accent_color=E879F9" alt="Marina's latest Spotify track" />
 </a>
 
-**One-time setup:** authorize your Spotify account in the [widget configurator](https://spotify-recently-played.jeffreyca.workers.dev/). The service only displays listening activity after the account has connected there. You can disconnect the integration from its configurator and revoke its access from [Spotify account apps](https://www.spotify.com/account/apps/).
+*Showing only the latest track.*
 
 </div>
 
