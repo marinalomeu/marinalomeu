@@ -148,7 +148,7 @@ A few experiments and products from my digital lab.
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=wi5lntndt5f8k6c0wxxndr1kt&count=1&now_playing=1&progress=1&bg_color=0D1117&text_color=E5E7EB&accent_color=E879F9" alt="Marina's latest Spotify track" />
 </a>
 
-*Showing only the latest track.*
+*This is my latest track.*
 
 </div>
 
@@ -167,8 +167,6 @@ I'm always happy to connect with people who enjoy building things, exchanging id
 <a href="https://github.com/marinalomeu">GitHub</a>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=marinalomeu&style=flat-square&color=E879F9&label=PROFILE+VIEWS" alt="Profile views" />
 
 <sub>Designed with curiosity, coffee and a little bit of ✨</sub>
 
